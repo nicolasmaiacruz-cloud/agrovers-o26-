@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroFuturo | Sucessão Familiar e Tecnologia Sustentável</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="accessibility-bar" role="toolbar" aria-label="Ferramentas de Acessibilidade">
+        <button id="btn-font-decrease" aria-label="Diminuir tamanho do texto">A-</button>
+        <button id="btn-font-increase" aria-label="Aumentar tamanho do texto">A+</button>
+        <button id="btn-contrast" aria-label="Alternar alto contraste"><i class="fa-solid to-contrast fa-moon"></i> Alto Contraste</button>
+    </div>
+
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo" aria-label="AgroFuturo Home">Agro<span>Futuro</span></a>
+            <nav class="nav" aria-label="Navegação Principal">
+                <a href="#beneficios">Benefícios</a>
+                <a href="#tecnologia">Tecnologia</a>
+                <a href="#depoimentos">Casos de Sucesso</a>
+                <a href="#faq">Perguntas Frequentes</a>
+            </nav>
+            <a href="#cta-form" class="btn btn-primary">Garantir o Futuro do Campo</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="tag">A Nova Era do Agronegócio</span>
+                <h1>O elo entre a inovação e o legado da sua terra</h1>
+                <p>Traga a nova geração de volta ao campo com tecnologia sustentável. Transforme sua propriedade em uma empresa agrícola moderna, altamente produtiva e em perfeito equilíbrio com a natureza.</p>
+                <div class="hero-actions">
+                    <a href="#cta-form" class="btn btn-primary btn-large">Iniciar Transformação Digital</a>
+                    <a href="#tecnologia" class="btn btn-secondary btn-large">Conhecer a Tecnologia</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="hero-badge">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <div>
+                        <strong>+42%</strong>
+                        <span>Eficiência Produtiva</span>
+                    </div>
+                </div>
+                <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&q=80&w=800" alt="Jovem produtor rural utilizando tablet com drone sobrevoando plantação sustentável" class="hero-img">
+            </div>
+        </div>
+    </section>
+
+    <section id="beneficios" class="beneficios">
+        <div class="container">
+            <div class="section-header">
+                <h2>Por que a tecnologia sustentável é a chave para a sucessão familiar?</h2>
+                <p>O campo mudou. Conectamos o conhecimento tradicional dos pais com o dinamismo tecnológico que o jovem procura.</p>
+            </div>
+            <div class="grid-beneficios">
+                <div class="card-beneficio">
+                    <div class="icon-wrapper"><i class="fa-solid fa-leaf"></i></div>
+                    <h3>Sustentabilidade Lucrativa</h3>
+                    <p>Práticas regenerativas que reduzem o custo com insumos químicos em até 30% e valorizam o preço final do seu produto no mercado.</p>
+                </div>
+                <div class="card-beneficio">
+                    <div class="icon-wrapper"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <h3>Gestão na Palma da Mão</h3>
+                    <p>Substitua planilhas antigas por softwares de inteligência artificial. Monitore a saúde do solo e do clima de onde estiver.</p>
+                </div>
+                <div class="card-beneficio">
+                    <div class="icon-wrapper"><i class="fa-solid fa-handshake-angle"></i></div>
+                    <h3>Sucessão Sem Conflitos</h3>
+                    <p>Crie um ambiente de inovação que motiva os filhos a assumirem o negócio, aliando propósito ecológico e alta rentabilidade financeira.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tecnologia" class="tecnologia-carousel-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Tecnologias que encantam e modernizam</h2>
+                <p>Ferramentas de ponta projetadas para atrair jovens talentos e maximizar os resultados da fazenda.</p>
+            </div>
+            <div class="carousel-container">
+                <div class="carousel-track-wrapper">
+                    <div id="carousel-track" class="carousel-track">
+                        </div>
+                </div>
+                <div class="carousel-controls">
+                    <button id="carousel-prev" class="btn-carousel" aria-label="Slide anterior"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button id="carousel-next" class="btn-carousel" aria-label="Próximo slide"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="depoimentos" class="depoimentos">
+        <div class="container">
+            <div class="section-header">
+                <h2>Quem inovou já colhe os resultados</h2>
+                <p>Histórias reais de famílias que uniram gerações através da tecnologia verde.</p>
+            </div>
+            <div class="grid-depoimentos">
+                <div class="card-depoimento">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p>"Meu filho cogitava ir para a cidade trabalhar com TI. Quando mostrei que poderíamos implementar inteligência artificial e drones no manejo orgânico da fazenda, os olhos dele brilharam. Hoje ele lidera nossa operação digital."</p>
+                    <div class="autor">
+                        <strong>Roberto Almeida, 58 anos</strong>
+                        <span>Produtor de Grãos - Cascavel/PR</span>
+                    </div>
+                </div>
+                <div class="card-depoimento">
+                    <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                    <p>"Sempre quis continuar o legado dos meus avós, mas sentia falta de inovação. Com a consultoria em agricultura de precisão e foco sustentável, aumentamos a produção sem desmatar um único hectare. O campo é o futuro."</p>
+                    <div class="autor">
+                        <strong>Juliana Mendes, 26 anos</strong>
+                        <span>Eng. Agrônoma e Sucessora - Rio Verde/GO</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Dúvidas Frequentes</h2>
+                <p>Esclareça os principais pontos sobre o processo de transição tecnológica e sucessão familiar familiar.</p>
+            </div>
+            <div id="faq-accordion" class="accordion-container">
+                </div>
+        </div>
+    </section>
+
+    <section id="cta-form" class="cta-section">
+        <div class="container cta-container">
+            <div class="cta-text">
+                <h2>Prepare sua propriedade para as próximas gerações</h2>
+                <p>Não espere o negócio tradicional se tornar obsoleto. Fale hoje mesmo com um consultor especialista em governança familiar e inovação agroecológica.</p>
+                <div class="cta-urgency">
+                    <i class="fa-solid fa-clock"></i> <span>Vagas limitadas para o programa de mentoria de transição deste trimestre.</span>
+                </div>
+            </div>
+            <div class="cta-card">
+                <h3>Solicitar Diagnóstico Gratuito</h3>
+                <form id="form-conversao" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="nome">Nome Completo</label>
+                        <input type="text" id="nome" name="nome" required placeholder="Ex: João Silva">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-mail Profissional</label>
+                        <input type="email" id="email" name="email" required placeholder="Ex: joao@fazenda.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="whatsapp">WhatsApp</label>
+                        <input type="tel" id="whatsapp" name="whatsapp" required placeholder="(00) 00000-0000">
+                    </div>
+                    <div class="form-group">
+                        <label for="tamanho">Tamanho da Propriedade</label>
+                        <select id="tamanho" name="tamanho" required>
+                            <option value="" disabled selected>Selecione uma opção</option>
+                            <option value="pequena">Até 50 hectares</option>
+                            <option value="media">De 50 a 500 hectares</option>
+                            <option value="grande">Acima de 500 hectares</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Garantir Meu Diagnóstico</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-main">
+        <div class="container footer-container">
+            <p>&copy; 2026 AgroFuturo Inovações Sustentáveis LTDA. Todos os direitos reservados.</p>
+            <div class="footer-links">
+                <a href="#">Políticas de Privacidade</a>
+                <a href="#">Termos de Uso</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
